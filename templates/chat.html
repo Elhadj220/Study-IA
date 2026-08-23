@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}<main class="max-w-4xl mx-auto px-4 sm:px-6 py-10"><p class="eyebrow">RAG · CHAT</p><h1 class="text-4xl font-extrabold mt-2 flex items-center gap-3"><span class="w-8 h-8 text-violet">{% include "icons/message-circle.html" %}</span>Demander à mon cours</h1>
+<form method="post" class="mt-7 card p-5 flex gap-3">{% csrf_token %}<input name="question" required class="field-input mt-0" placeholder="Ex. Explique-moi ce concept simplement..."><button class="btn-primary">Demander</button></form>
+{% if answer %}<section class="card p-7 mt-6"><div class="whitespace-pre-line leading-7">{{answer}}</div>{% if sources %}<div class="border-t mt-6 pt-5"><p class="text-xs font-bold text-slate-400">SOURCES UTILISÉES</p>{% for source in sources %}<p class="text-sm text-slate-500 mt-2">{{source|truncatechars:350}}</p>{% endfor %}</div>{% endif %}</section>{% endif %}
+</main>{% endblock %}

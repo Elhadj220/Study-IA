@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block content %}<main class="max-w-7xl mx-auto px-4 sm:px-6 py-10"><a href="/cours/" class="text-sm text-slate-500 hover:text-ink">← Mes cours</a><div class="mt-5 card-dark p-8"><p class="text-white/60 text-sm">COURS</p><h1 class="text-4xl font-extrabold mt-2">{{course.title}}</h1></div>
+<div class="grid sm:grid-cols-3 gap-5 mt-6">
+<a href="/cours/{{course.id}}/resume/" class="card p-6"><span class="icon-tile w-10 h-10 p-2 inline-grid">{% include "icons/sparkles.html" %}</span><h2 class="font-bold mt-4">Résumé intelligent</h2></a>
+<a href="/cours/{{course.id}}/quiz/" class="card p-6"><span class="icon-tile w-10 h-10 p-2 inline-grid">{% include "icons/help-circle.html" %}</span><h2 class="font-bold mt-4">Générer un quiz</h2></a>
+<a href="/cours/{{course.id}}/chat/" class="card p-6"><span class="icon-tile w-10 h-10 p-2 inline-grid">{% include "icons/message-circle.html" %}</span><h2 class="font-bold mt-4">Demander à mon cours</h2></a>
+</div>
+<section class="card p-7 mt-6"><h2 class="font-bold">Aperçu du support</h2><p class="text-slate-600 mt-4 whitespace-pre-line">{{course.extracted_text|truncatechars:3000}}</p></section></main>{% endblock %}

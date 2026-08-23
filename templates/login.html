@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block title %}Connexion · AI Study Coach{% endblock %}{% block content %}
+<main class="max-w-md mx-auto px-4 sm:px-6 py-16"><div class="card p-8"><div class="w-12 h-12 bg-gradient-to-br from-violet to-mint rounded-2xl text-white grid place-items-center font-bold">AI</div><h1 class="text-3xl font-extrabold mt-6">Bon retour</h1><p class="text-slate-500 mt-2">Connectez-vous à votre espace d'étude.</p>
+<form method="post" class="mt-7">{% csrf_token %}<input name="username" required class="field-input mt-0 mb-3" placeholder="Nom d'utilisateur"><input name="password" required type="password" class="field-input mt-0" placeholder="Mot de passe"><button class="btn-primary btn-block mt-5">Se connecter</button></form>
+<p class="text-center text-sm text-slate-500 mt-5">Pas encore de compte ? <a class="text-violet font-semibold hover:text-violet-dark" href="/inscription/">Créer un compte</a></p></div></main>{% endblock %}

@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block content %}<main class="max-w-4xl mx-auto px-4 sm:px-6 py-10"><a href="/cours/{{course.id}}/" class="text-sm text-slate-500 hover:text-ink">← {{course.title}}</a><h1 class="text-4xl font-extrabold mt-5 flex items-center gap-3"><span class="w-8 h-8 text-violet">{% include "icons/sparkles.html" %}</span>Résumé intelligent</h1>
+<div class="card p-8 mt-7"><div class="whitespace-pre-line leading-8">{{result}}</div></div>
+<a href="/cours/{{course.id}}/quiz/" class="btn-primary mt-6">Générer un quiz →</a>
+</main>{% endblock %}
