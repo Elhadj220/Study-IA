@@ -16,6 +16,8 @@ if RENDER_HOSTNAME:
     ALLOWED_HOSTS.append(RENDER_HOSTNAME)
     CSRF_TRUSTED_ORIGINS=[f"https://{RENDER_HOSTNAME}"]
     SECURE_PROXY_SSL_HEADER=("HTTP_X_FORWARDED_PROTO","https")
+    SESSION_COOKIE_SECURE=True
+    CSRF_COOKIE_SECURE=True
 INSTALLED_APPS=[
 "django.contrib.admin","django.contrib.auth","django.contrib.contenttypes",
 "django.contrib.sessions","django.contrib.messages","django.contrib.staticfiles","coach"]
