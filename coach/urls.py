@@ -10,6 +10,6 @@ path("cours/<int:course_id>/resume/",views.summary,name="summary"),
 path("cours/<int:course_id>/quiz/",views.quiz,name="quiz"),
 path("cours/<int:course_id>/chat/",views.chat,name="chat"),
 path("inscription/",views.register_view,name="register"),
-path("connexion/",views.login_view,name="login"),
+path("connexion/",views.SignInView.as_view(),name="login"),
 path("deconnexion/",views.logout_view,name="logout"),
 ]

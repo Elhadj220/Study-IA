@@ -4,4 +4,4 @@
 <a href="/cours/{{course.id}}/quiz/" class="card p-6"><span class="icon-tile w-10 h-10 p-2 inline-grid">{% include "icons/help-circle.html" %}</span><h2 class="font-bold mt-4">Générer un quiz</h2></a>
 <a href="/cours/{{course.id}}/chat/" class="card p-6"><span class="icon-tile w-10 h-10 p-2 inline-grid">{% include "icons/message-circle.html" %}</span><h2 class="font-bold mt-4">Demander à mon cours</h2></a>
 </div>
-<section class="card p-7 mt-6"><h2 class="font-bold">Aperçu du support</h2><p class="text-slate-600 mt-4 whitespace-pre-line">{{course.extracted_text|truncatechars:3000}}</p></section></main>{% endblock %}
+<section class="card p-7 mt-6"><h2 class="font-bold">Aperçu du support</h2><p class="text-slate-600 mt-4 whitespace-pre-line">{{course.extracted_text|truncatechars:3000|default:"Aucun texte n'a pu être extrait de ce document."}}</p></section></main>{% endblock %}
