@@ -68,7 +68,7 @@ static/             CSS (Tailwind)
 
 ## Déploiement
 
-[`render.yaml`](render.yaml) décrit le service et sa base PostgreSQL pour Render (*New > Blueprint*). Sur l'offre gratuite, les fichiers importés sont perdus au redéploiement ; le texte extrait, lui, est en base.
+[`render.yaml`](render.yaml) décrit le service pour Render (*New > Blueprint*). `DATABASE_URL` doit pointer vers une base PostgreSQL externe, par exemple [Neon](https://neon.com), car les bases gratuites de Render expirent après 30 jours. Sur l'offre gratuite, les fichiers importés sont perdus au redéploiement ; le texte extrait, lui, est en base.
 
 ## Limites
 
